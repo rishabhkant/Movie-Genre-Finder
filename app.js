@@ -61,7 +61,7 @@ function renderMovie(result, num = 0){
     img.src = `${base_url}w500${result[num].poster_path}`;
     moviePoster.appendChild(img);
     
-    const movieName = document.createElement('h3');
+    const movieName = document.createElement('h2');
     const movieInfo = document.createElement('p');
 
     movieName.textContent = result[num].original_title;
