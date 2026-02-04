@@ -9,8 +9,7 @@ const buttons = document.getElementById('likeOrDislikeBtns');
 
 
 const xhr = new XMLHttpRequest();
-const readToken = 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJjYWQxZWU5M2U5MjkyZTQ5ZmZmMDEyZTRmZjU0ZTc3MiIsIm5iZiI6MTc3MDA1MDY3MS43MSwic3ViIjoiNjk4MGQ0NmZkYzE2MjE5MWFkOGMzYmM1Iiwic2NvcGVzIjpbImFwaV9yZWFkIl0sInZlcnNpb24iOjF9.LYcsTOcpRm177lzinh5TvFWGeSTG4HX0qLgxaUzvZsQ';
-const apiKey = 'cad1ee93e9292e49fff012e4ff54e772';
+const apiKey = 'cad1ee93e9292e49fff012e4ff54e772'; //public 
 const base_url =  "http://image.tmdb.org/t/p/";
 
 xhr.open(

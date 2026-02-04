@@ -19,8 +19,10 @@ body {
 }
 
 #movieInfo {
-    width:  65%;
+    width:  75%;
     margin:  32px auto;
+    display: flex;
+    justify-content: space-between;
 }
 
 #movieInfo:after {
@@ -31,7 +33,7 @@ body {
 
 #moviePoster, #movieText {
     width:  50%;
-    float:  left;
+    /* float:  left; */
 }
 
 img#moviePoster {
